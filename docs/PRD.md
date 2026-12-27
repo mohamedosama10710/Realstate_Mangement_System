@@ -72,7 +72,7 @@ Modules: Identity, Listings, Search, Messaging, Bookings, Admin.
 | Area | Technology | Phase |
 |---|---|---|
 | Frontend | Next.js, TypeScript, Tailwind, ArcGIS Maps SDK | 1 |
-| Backend | ASP.NET Core (.NET 10), EF Core, FluentValidation | 1 |
+| Backend | ASP.NET Core (.NET 11), EF Core, FluentValidation | 1 |
 | Auth | ASP.NET Core Identity, JWT, Google login | 1 |
 | Data | SQL Server (spatial), Elasticsearch, Kibana | 1 |
 | Files | SeaweedFS locally; Cloudflare R2 or Azure Blob in production | 1 |

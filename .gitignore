@@ -1,0 +1,26 @@
+# Environment
+.env
+frontend/.env.local
+frontend/.env*.local
+
+# Build outputs
+bin/
+obj/
+.next/
+
+# Dependencies
+node_modules/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# .NET
+*.csproj.user

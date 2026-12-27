@@ -1,10 +1,10 @@
 # Real Estate Map-Search Platform
 
 ## Project Summary
-Real estate map-search platform for Saudi Arabia (launching in Riyadh), built with **Next.js + TypeScript** (frontend) and **ASP.NET Core .NET 10, EF Core, SQL Server, Elasticsearch** (backend) following a **Modular Monolith with Clean Architecture**.
+Real estate map-search platform for Saudi Arabia (launching in Riyadh), built with **Next.js + TypeScript** (frontend) and **ASP.NET Core .NET 11, EF Core, SQL Server, Elasticsearch** (backend) following a **Modular Monolith with Clean Architecture**.
 
 ## Structure & Modules
-- **Modules**: `Identity`, `Listings`, `Search`, `Messaging`, `Bookings`, `Admin`.
+- **Modules**: `Identity`, `Listings`, `Search`, `Admin`.
 - **Frontend**: Next.js, Tailwind, ArcGIS Maps SDK (RTL Arabic first).
 - **Files**: SeaweedFS (local), Cloudflare R2 / Azure Blob (production).
 
@@ -16,8 +16,8 @@ Real estate map-search platform for Saudi Arabia (launching in Riyadh), built wi
   `Co-Authored-By: Claude Code <noreply@anthropic.com>`
 
 ## Build, Lint, & Test Commands
-- Backend build/test: `dotnet build`, `dotnet test` (TODO: verify test suite setup)
-- Frontend build/lint: `npm run build`, `npm run lint` (TODO: verify npm scripts setup)
+- Backend build/test: `dotnet build && dotnet test`
+- Frontend build/lint: `npm run build && npm run lint`
 
 ## Security Basics
 - Server-side authorization and ownership checks on every resource (**IDOR prevention**).

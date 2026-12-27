@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [ feat/project-setup ]
+  pull_request:
+    branches: [ feat/project-setup ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '26'
+
+      - name: Build and Test Backend
+        run: |
+          dotnet restore
+          dotnet build --configuration Release
+          dotnet test --no-build
+
+      - name: Build and Lint Frontend
+        run: |
+          cd frontend
+          npm install
+          npm run build
+          npm run lint
