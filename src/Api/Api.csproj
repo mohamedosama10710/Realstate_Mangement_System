@@ -7,8 +7,24 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
     <PackageReference Include="DotNetEnv" Version="3.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Modules\Identity\Identity.Core\Identity.Core.csproj" />
+    <ProjectReference Include="..\Modules\Identity\Identity.Infrastructure\Identity.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Listings\Listings.Core\Listings.Core.csproj" />
+    <ProjectReference Include="..\Modules\Listings\Listings.Infrastructure\Listings.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Search\Search.Core\Search.Core.csproj" />
+    <ProjectReference Include="..\Modules\Search\Search.Infrastructure\Search.Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules\Admin\Admin.Core\Admin.Core.csproj" />
+    <ProjectReference Include="..\Modules\Admin\Admin.Infrastructure\Admin.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
